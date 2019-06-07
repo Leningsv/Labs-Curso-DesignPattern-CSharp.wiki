@@ -1,8 +1,8 @@
-Define un esqueleto con una clase base.
+* Define un esqueleto con una clase base.
 
-Define el orden de ejecucion de los metodos.
+* Define el orden de ejecucion de los metodos.
 
-Sus hijos implementan las funciones de la clase base.
+* Sus hijos implementan las funciones de la clase base.
 
 ```
 using System;
