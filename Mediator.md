@@ -1,0 +1,1 @@
+Encargado de la comunicacion de distintos objetos
